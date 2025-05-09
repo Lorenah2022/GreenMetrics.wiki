@@ -7,6 +7,7 @@ Este manual proporciona una guía paso a paso para utilizar **GreenMetrics**, de
 
 ## Índice:
 - [Login](Login)
+- [Register](Register)
 
 ***
 
@@ -24,6 +25,30 @@ Además, se ofrece la posibilidad de continuar sin iniciar sesión, mediante la 
 |[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/login.jpg]] | [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/error_login.jpg]] |
 |:--:|:--:|
 | **Página de inicio de sesión** | **Error al iniciar sesión** |
+
+
+
+# Register
+
+Después de seleccionar la opción "Crear una cuenta aquí", se mostrará una ventana de registro en la que el usuario debe completar los siguientes campos:
+* Nombre de usuario
+* Correo electrónico
+* Contraseña
+* Repetir la contraseña
+
+Para garantizar un nivel adecuado de seguridad, la contraseña debe cumplir con los siguientes requisitos:
+
+* Contener al menos una letra mayúscula
+* Contener al menos una letra minúscula
+* Incluir al menos un número
+* Tener una **longitud mínima de ocho caracteres**
+
+La contraseña debe introducirse dos veces para verificar que ha sido escrita correctamente y coincide con la intención del usuario.
+
+Si todos los campos del formulario se completan de forma válida, el sistema redirigirá automáticamente a la ventana de **inicio de sesión (Login)**. En caso de que alguno de los valores sea incorrecto o no cumpla los requisitos, se mostrarán mensajes de error informativos indicando el problema.
+|[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/register.jpg]] | [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/error_register.jpg]] |
+|:--:|:--:|
+| **Página de registro** | **Mensaje de error** |
 
 
 
