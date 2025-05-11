@@ -40,7 +40,7 @@ En esta ventana, el usuario debe introducir sus credenciales para acceder a la a
 
 1. **Iniciar sesión con Google**: Se puede seleccionar la opción "Iniciar sesión con Google", lo que permitirá autenticar al usuario mediante su cuenta de Google.
 
-2. **Iniciar sesión con credenciales propias**: Si el usuario se ha registrado previamente, puede acceder introduciendo su correo electrónico y contraseña. En caso de que alguno de los datos ingresados sea incorrecto, se mostrará una notificación genérica informando que los datos son incorrectos. Si las credenciales son correctas nos llevará a la página principal.
+2. **Iniciar sesión con credenciales propias**: Si el usuario se ha registrado previamente, puede acceder introduciendo su correo electrónico y contraseña. En caso de que alguno de los datos sea incorrecto, se mostrará una notificación genérica informando que los datos son incorrectos. Si las credenciales son correctas nos llevará a la página principal.
 
 Si el usuario aún no está registrado, puede hacerlo seleccionando la opción "[Crear una cuenta aquí](#Registrarse)".
 
@@ -116,7 +116,7 @@ Además de permitir la modificación de los datos de la cuenta, la funcionalidad
 * **Añadir nuevos administradores**: Los administradores tienen la capacidad de añadir nuevos usuarios con permisos de administración, permitiendo la expansión controlada de roles administrativos.
 * **Eliminar administradores**: Esta opción permite cambiar el rol de un administrador a usuario regular. Sin embargo, esta acción está restringida exclusivamente al superadministrador, con el objetivo de evitar que se elimine al **superadministrador** y para prevenir que otros administradores degraden indiscriminadamente el rol de otros administradores.
 
-Para llevar a cabo estos cambios, es necesario ingresar el correo electrónico del usuario cuyo rol se desea modificar, así como designar el nuevo rol correspondiente. En caso de que un administrador intente cambiar el rol de otro administrador sin ser superadministrador, el sistema mostrará un mensaje de error, asegurando la integridad y el control de los permisos.
+Para llevar a cabo estos cambios, es necesario poner el correo electrónico del usuario cuyo rol se desea modificar, así como designar el nuevo rol correspondiente. En caso de que un administrador intente cambiar el rol de otro administrador sin ser superadministrador, el sistema mostrará un mensaje de error, asegurando la integridad y el control de los permisos.
 
 Para que los cambios se guarden es necesario pulsar el botón "Cambiar rol", en caso de dar al botón "Cancelar" los cambios no se guardarán.
 
@@ -285,7 +285,7 @@ Este informe calcula automáticamente el **ratio de asignaturas sostenibles fren
 
 El sistema calcula el porcentaje de asignaturas sostenibles en relación con el total de asignaturas ofertadas para los programas de grado y máster, y presenta esta información en un informe detallado. 
 
-**En caso de que falten datos** para alguno de los programas académicos, el sistema **descargará y procesará automáticamente los datos faltantes** correspondientes antes de continuar con la generación del informe. Todo el proceso está diseñado para ser lo más autónomo posible, facilitando así la actualización anual del informe con un mínimo de intervención manual.
+**En caso de que falten datos** para alguno de los programas académicos, el sistema **descargará y procesará automáticamente los datos que faltan** antes de continuar con la generación del informe. Todo el proceso está diseñado para ser lo más autónomo posible, facilitando así la actualización anual del informe con un mínimo de intervención manual.
 
 > _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página donde deberá seleccionar el curso académico del que desea generar el informe y pulsar el botón "**Descargar informe**". En el caso de que no este disponible el año del cuál se desea generar el informe, será necesario descargar los datos previamente; como se indica en el apartado [Descargar datos nuevos](####Descargar-datos-nuevos)._
 
