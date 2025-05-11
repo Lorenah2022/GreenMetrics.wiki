@@ -18,7 +18,7 @@ Este manual proporciona una guía paso a paso para utilizar **GreenMetrics**, de
     * [Manual](Manual)
     * [Cerrar sesión](Cerrar-sesión)
   * [Informes](Informes)
-    * [Informe Annual Operation Maintenance Percentage (1_19)](Informe-Annual-Operation-Maintenance-Percentage-(1_19))
+    * [Annual Operation Maintenance Percentage (1_19)](Annual-Operation-Maintenance-Percentage-(1_19))
     * [Number of Courses on Environment and Sustainability (6_1)](Number-of-Courses-on-Environment-and-Sustainability-(6_1))
       * [Realizar una búsqueda](Realizar-una-búsqueda)
       * [Descargar datos nuevos](Descargar-datos-nuevos)
@@ -191,7 +191,7 @@ A continuación se contará en detalle las diferentes páginas que se muestran p
 | **Página principal**| **Ejemplo de búsqueda de informes** | 
 
 
-### Informe Annual Operation Maintenance Percentage (1_19)
+### Annual Operation Maintenance Percentage (1_19)
 Este informe recoge y organiza información sobre las **actividades de mantenimiento realizadas en los edificios de la Universidad de Burgos (UBU)**, obtenida automáticamente a partir de las licitaciones publicadas en su portal de contratación. El sistema analiza cada anuncio, extrae los datos clave —como el tipo de contrato, el tipo de mantenimiento, el número de expediente y el enlace a la fuente original— y los presenta en un documento estructurado en formato Word y PDF.
 
 > _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página destinada a la [configuración de la API](###Datos-de-la-API), donde deberá introducir los datos necesarios para completar el proceso de generación del informe._
