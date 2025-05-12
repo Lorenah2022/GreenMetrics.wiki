@@ -297,11 +297,11 @@ El sistema calcula el porcentaje de asignaturas sostenibles en relación con el 
 ### Total Research Funds Dedicated to Sustainability Research (in US Dollars) (6_4)
 Este informe **calcula automáticamente los fondos destinados a investigación sostenible por la Universidad de Burgos (UBU)**. Los datos necesarios para este cálculo se extraen de un archivo Excel que contiene información sobre las asignaciones económicas para proyectos de investigación. El sistema identifica las partidas correspondientes a proyectos sostenibles y calcula el total de fondos en dólares estadounidenses (US dollars) destinados a dichos proyectos.
 
-> _Para generar este informe, el usuario debe cargar el archivo Excel que contiene la información sobre las asignaciones económicas destinadas a proyectos de investigación. Para ello, debe hacer clic en el botón "Subir su fichero Excel". En la siguiente página, se mostrará el nombre del archivo que se va a cargar, permitiendo al usuario modificarlo en caso de que no haya seleccionado el archivo correcto. Al hacer clic en el botón "Aceptar", el sistema redirigirá al usuario a la página [de configuración de la API](###Datos de la API) para continuar con el proceso._
+> _Para generar este informe, el usuario debe cargar el archivo Excel que contiene la información sobre las asignaciones económicas destinadas a proyectos de investigación. Para ello, debe hacer clic en el botón "Subir su fichero Excel". En la siguiente página, se mostrará el nombre del archivo que se va a cargar, permitiendo al usuario modificarlo en caso de que no haya seleccionado el archivo correcto. Al hacer clic en el botón "Aceptar", el sistema redirigirá al usuario a la página [de configuración de la API](###Datos-de-la-API) para continuar con el proceso._
 
-[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_4.jpg]] | 
-|:--:|
-| **Total Research Funds Dedicated to Sustainability Research (in US Dollars)**| 
+[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_4.jpg]] |[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_4_2.jpg]]|
+|:--:|:--:|
+|**Paso 1** | **Paso 2** | 
 
 ### Number of Scholarly Publications on Sustainability (6_7)
 Este informe calcula automáticamente el **número de publicaciones académicas relacionadas con la sostenibilidad realizadas por la Universidad de Burgos (UBU)**. Los datos necesarios para este cálculo se extraen de una consulta automatizada realizada a Google Scholar. 
