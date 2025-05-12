@@ -84,7 +84,7 @@ At the top of the page is the [navigation bar](##Navigation-bar), which is commo
 
 The available [reports](##reports) are organised according to their category, and hovering the cursor over each of them displays a list of all the associated reports. Reports that have already been implemented are visually highlighted using **bold**, allowing the user to quickly identify which are available for consultation and which have not yet been implemented.
 
-[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/English/pagina_principal.jpg]]|
+[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/pagina_principal.jpg]]|
 |:--:|
 | **Home page** |
 
@@ -98,7 +98,7 @@ The navigation bar contains a drop-down menu represented by the "≡" icon, whic
 * [**Manual**](###Manual): Redirects the user to the corresponding manual for the current interface, providing additional documentation on the use of the application.
 * [**Logout**](###Logout): Allows the user to end their session and safely exit the application.
 
-[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Enlgish/barra_navegacion.jpg]]|
+[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/English/barra_navegacion.jpg]]|
 |:--:|
 | **Navigation bar** |
 
@@ -195,7 +195,7 @@ Closes the current session and redirects to the [login](#login) page. Once in th
 ## Reports
 The different pages displayed for the different reports will be counted in detail below.
 
-|[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/English/pagina_principal.jpg]] |[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/English/buscar_informes.jpg]]|
+|[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/pagina_principal.jpg]] |[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/buscar_informes.jpg]]|
 |:--:|:--:|
 | **Home page**| **Example of report search** | 
 
