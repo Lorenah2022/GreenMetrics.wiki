@@ -304,11 +304,12 @@ The system calculates the percentage of sustainable subjects in relation to the 
 
 This report **automatically calculates the funds dedicated to sustainable research by the University of Burgos (UBU)**. The data required for this calculation is extracted from an Excel file containing information on financial allocations for research projects. The system identifies the items corresponding to sustainable projects and calculates the total funds in US dollars allocated to these projects.
 
-> To generate this report, the user must upload the Excel file containing the information on financial allocations for research projects. To do so, click on the ‘Upload your Excel file’ button. On the next page, the name of the file to be uploaded will be displayed, allowing the user to modify it in case he/she has not selected the correct file. By clicking on the ‘OK’ button, the system will redirect the user to the [API configuration](###API data) page to continue with the process.
+> To generate this report, the user must upload the Excel file containing the information on financial allocations for research projects. To do so, click on the ‘Upload your Excel file’ button. On the next page, the name of the file to be uploaded will be displayed, allowing the user to modify it in case he/she has not selected the correct file. By clicking on the ‘OK’ button, the system will redirect the user to the [API configuration](###API-data) page to continue with the process.
 
-[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/English/informe_6_4.jpg]] | 
-|:--:|
-| ** **Total Research Funds Dedicated to Sustainability Research (in US Dollars)**| 
+
+[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/English/informe_6_4.jpg]] |[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/English/informe_6_4_2.jpg]]|
+|:--:|:--:|
+| **Step 1** | **Step 2** |
 
 ### Number of Scholarly Publications on Sustainability (6_7)
 
