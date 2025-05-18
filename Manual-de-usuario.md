@@ -6,34 +6,35 @@ GreenMetrics facilita y optimiza el proceso de recopilación y análisis de dato
 Este manual proporciona una guía paso a paso para utilizar **GreenMetrics**, desde la selección del informe hasta la visualización de los resultados. Encontrarás instrucciones detalladas para ingresar los parámetros necesarios, generar informes y explorar las funcionalidades avanzadas de la aplicación. 
 
 ## Índice:
-- [Login](Login)
-- [Registrarse](Registrarse)
-- [Página principal](Página-principal)
-  * [Barra de navegación](Barra-de-navegación)
-    * [Perfil](Perfil)
-      * [Perfil de administrador](Perfil-de-administrador)
-      * [Perfil de usuario](Perfil-de-usuario)
-      * [Perfil visitante](Perfil-visitante)
-    * [Ajustes](Ajustes)
-    * [Manual](Manual)
-    * [Cerrar sesión](Cerrar-sesión)
-  * [Informes](Informes)
-    * [Annual Operation Maintenance Percentage (1_19)](Annual-Operation-Maintenance-Percentage-(1_19))
-    * [Number of Courses on Environment and Sustainability (6_1)](Number-of-Courses-on-Environment-and-Sustainability-(6_1))
-      * [Realizar una búsqueda](Realizar-una-búsqueda)
-      * [Descargar datos nuevos](Descargar-datos-nuevos)
-      * [Descargar informe](Descargar-informe)
-    * [Total number of courses or modules offered (6_2)](Total-number-of-courses-or-modules-offered-(6_2))
-    * [Ratio of sustainability courses to total courses/subjects (6_3)](Ratio-of-sustainability-courses-to-total-courses/subjects-(6_3))
-    * [Total Research Funds Dedicated to Sustainability Research (in US Dollars) (6_4)](Total-Research-Funds-Dedicated-to-Sustainability-Research-(in-US-Dollars)-(6_4))
-    * [Number of Scholarly Publications on Sustainability (6_7)](Number-of-Scholarly-Publications-on-Sustainability-(6_7))
-    * [Number of Events on Environment and Sustainability(6_8)](Number-of-Events-on-Environment-and-Sustainability-(6_8))
-  * [Tipos de interfaces](Tipos-de-interfaces)
-    * [Datos de la API](Datos-de-la-API)
-    * [Página que solicita años](Página-que-solicita-años)
-    * [Página que solicita un rango de años](Página-que-solicita-un-rango-de-años)
+- [Login](#login)
+- [Registrarse](#registrarse)
+- [Página principal](#p%C3%A1gina-principal)
+  * [Barra de navegación](#barra-de-navegaci%C3%B3n)
+    * [Perfil](#perfil)
+      * [Perfil de administrador](#perfil-de-administrador)
+      * [Perfil de usuario](#perfil-de-usuario)
+      * [Perfil visitante](#perfil-visitante)
+    * [Ajustes](#ajustes)
+    * [Manual](#manual)
+    * [Cerrar sesión](#cerrar-sesi%C3%B3n)
+  * [Informes](#informes)
+    * [Annual Operation Maintenance Percentage (1_19)](#annual-operation-maintenance-percentage-(1_19))
+    * [Number of Courses on Environment and Sustainability (6_1)](#number-of-courses-on-environment-and-sustainability-(6_1))
+      * [Realizar una búsqueda](#realizar-una-búsqueda)
+      * [Descargar datos nuevos](#descargar-datos-nuevos)
+      * [Descargar informe](#descargar-informe)
+    * [Total number of courses or modules offered (6_2)](#total-number-of-courses-or-modules-offered-(6_2))
+    * [Ratio of sustainability courses to total courses/subjects (6_3)](#ratio-of-sustainability-courses-to-total-courses/subjects-(6_3))
+    * [Total Research Funds Dedicated to Sustainability Research (in US Dollars) (6_4)](#total-research-funds-dedicated-to-sustainability-research-(in-us-dollars)-(6_4))
+    * [Number of Scholarly Publications on Sustainability (6_7)](#number-of-scholarly-publications-on-sustainability-(6_7))
+    * [Number of Events on Environment and Sustainability(6_8)](#number-of-events-on-environment-and-sustainability-(6_8))
+  * [Tipos de interfaces](#tipos-de-interfaces)
+    * [Datos de la API](#datos-de-la-api)
+    * [Página que solicita años](#p%C3%A1gina-que-solicita-a%C3%B1os)
+    * [Página que solicita un rango de años](#p%C3%A1gina-que-solicita-un-rango-de-a%C3%B1os)
     
 ***
+
 
 # Login
 En esta ventana, el usuario debe introducir sus credenciales para acceder a la aplicación. Existen dos opciones para iniciar sesión:
@@ -75,9 +76,9 @@ Si todos los campos del formulario se completan de forma válida, el sistema red
 | **Página de registro** | **Mensaje de error** |
 
 # Página principal
-En la parte superior de la página se encuentra la [barra de navegación](##Barra-de-navegación), que es común a todas las interfaces de la aplicación. Esta barra permite al usuario acceder fácilmente a las distintas secciones del sistema.
+En la parte superior de la página se encuentra la [barra de navegación](#barra-de-navegaci%C3%B3n), que es común a todas las interfaces de la aplicación. Esta barra permite al usuario acceder fácilmente a las distintas secciones del sistema.
 
-Los [informes](##informes) disponibles están organizados en función de su categoría, y al pasar el cursor sobre cada una de ellas, se despliega un listado con todos los informes asociados. Los informes que ya han sido implementados se destacan visualmente mediante el uso de **negrita**, lo que permite al usuario identificar rápidamente cuáles están disponibles para su consulta y cuáles aún no han sido implementados.
+Los [informes](#informes) disponibles están organizados en función de su categoría, y al pasar el cursor sobre cada una de ellas, se despliega un listado con todos los informes asociados. Los informes que ya han sido implementados se destacan visualmente mediante el uso de **negrita**, lo que permite al usuario identificar rápidamente cuáles están disponibles para su consulta y cuáles aún no han sido implementados.
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/pagina_principal.jpg]]|
 |:--:|
@@ -87,10 +88,10 @@ Los [informes](##informes) disponibles están organizados en función de su cate
 
 En la barra de navegación se encuentra un menú desplegable representado por el icono "≡", que ofrece las siguientes opciones:
 
-* [**Perfil**](###Perfil): Muestra los datos del usuario, como el nombre de usuario y la dirección de correo electrónico. También permite al usuario cambiar su contraseña. Además, las opciones disponibles en esta sección pueden variar según el rol asignado al usuario.
-* [**Ajustes**](###Ajustes): Ofrece la posibilidad de modificar el idioma de la aplicación, ajustar el tamaño de la letra y activar el modo de daltonismo para facilitar la accesibilidad.
-* [**Manual**](###Manual): Redirige al usuario al manual correspondiente de la interfaz actual, proporcionando documentación adicional sobre el uso de la aplicación.
-* [**Cerrar sesión**](###Cerrar-sesión): Permite al usuario finalizar su sesión y salir de la aplicación de manera segura.
+* [**Perfil**](#perfil): Muestra los datos del usuario, como el nombre de usuario y la dirección de correo electrónico. También permite al usuario cambiar su contraseña. Además, las opciones disponibles en esta sección pueden variar según el rol asignado al usuario.
+* [**Ajustes**](#ajustes): Ofrece la posibilidad de modificar el idioma de la aplicación, ajustar el tamaño de la letra y activar el modo de daltonismo para facilitar la accesibilidad.
+* [**Manual**](#manual): Redirige al usuario al manual correspondiente de la interfaz actual, proporcionando documentación adicional sobre el uso de la aplicación.
+* [**Cerrar sesión**](#cerrar-sesi%C3%B3n): Permite al usuario finalizar su sesión y salir de la aplicación de manera segura.
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/barra_navegacion.jpg]]|
 |:--:|
@@ -166,7 +167,7 @@ El usuario tiene la posibilidad de modificar diversos parámetros de la interfaz
 * **Tamaño de letra**: Se puede ajustar el tamaño de la letra, permitiendo hacerla más grande o más pequeña según las necesidades del usuario.
 * **Modo Daltonismo**: La aplicación ofrece una opción para cambiar los colores de la interfaz, adaptándolos a un esquema que facilita la visualización para personas con dificultades de percepción cromática.
 
-Cuando el usuario realiza los ajustes deseados, puede hacer clic en el botón "**Guardar cambios**" para que las modificaciones se apliquen. En caso de no desear guardar los cambios, puede seleccionar el botón "**Volver atrás**", lo que descartará las modificaciones y regresará a la [página principal](#Página-principal) sin efectuar ningún cambio.
+Cuando el usuario realiza los ajustes deseados, puede hacer clic en el botón "**Guardar cambios**" para que las modificaciones se apliquen. En caso de no desear guardar los cambios, puede seleccionar el botón "**Volver atrás**", lo que descartará las modificaciones y regresará a la [página principal](#p%C3%A1gina-principal) sin efectuar ningún cambio.
 
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/ajustes.jpg]]|
@@ -194,7 +195,7 @@ A continuación se contará en detalle las diferentes páginas que se muestran p
 ### Annual Operation Maintenance Percentage (1_19)
 Este informe recoge y organiza información sobre las **actividades de mantenimiento realizadas en los edificios de la Universidad de Burgos (UBU)**, obtenida automáticamente a partir de las licitaciones publicadas en su portal de contratación. El sistema analiza cada anuncio, extrae los datos clave —como el tipo de contrato, el tipo de mantenimiento, el número de expediente y el enlace a la fuente original— y los presenta en un documento estructurado en formato Word y PDF.
 
-> _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página destinada a la [configuración de la API](###Datos-de-la-API), donde deberá introducir los datos necesarios para completar el proceso de generación del informe._
+> _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página destinada a la [configuración de la API](#datos-de-la-api), donde deberá introducir los datos necesarios para completar el proceso de generación del informe._
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_1_19.jpg]] | 
 |:--:|
@@ -211,7 +212,7 @@ La página de este informe presenta tres opciones, las cuáles se desglosan a co
 #### Realizar una búsqueda
 Esta página permite realizar consultas a la base de datos que contiene la información de las guías docentes que han sido descargadas y procesadas previamente.
 
-> Lo primero que debe hacerse es seleccionar el año para el cual se desea realizar la consulta. Si el año no aparece en la lista, significa que no se han descargado datos para ese período, por lo que será necesario proceder a la descarga de los mismos. Esta operación está detallada en el apartado [Descargar datos nuevos](####Descargar-datos-nuevos). 
+> Lo primero que debe hacerse es seleccionar el año para el cual se desea realizar la consulta. Si el año no aparece en la lista, significa que no se han descargado datos para ese período, por lo que será necesario proceder a la descarga de los mismos. Esta operación está detallada en el apartado [Descargar datos nuevos](#descargar-datos-nuevos). 
 
 > Una vez seleccionado el año, aparecerán varias opciones de filtrado:
 > * **Código asignatura**: Permite realizar una búsqueda por el código de la asignatura, ya sea introduciendo el código completo o una parte del mismo.
@@ -255,16 +256,16 @@ Esta página permite descargar datos nuevos. Lo primero que se nos pedirá será
 
 > Al pulsar el botón **"Aceptar"**, comenzará el proceso de descarga, cuyo progreso se mostrará en una ventana emergente.
 
-> Una vez finalizada la descarga, será necesario introducir los datos de configuración de la API (ver  [configuración de la API](###Datos-de-la-API)).
+> Una vez finalizada la descarga, será necesario introducir los datos de configuración de la API (ver  [configuración de la API](#datos-de-la-api)).
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/descargar_datos_1.jpg]] | 
 |:--:|
 | **Descargar datos nuevos**| 
 
 #### Descargar informe
-Esta página permite generar un informe a partir de los datos que hayan sido previamente descargados (ver el apartado [Descargar datos nuevos](####Descargar-datos-nuevos)). 
+Esta página permite generar un informe a partir de los datos que hayan sido previamente descargados (ver el apartado [Descargar datos nuevos](#descargar-datos-nuevos)). 
 
-> Al acceder, se mostrará una página donde se deberá seleccionar un rango de años (ver [Página que solicita años](###Página-que-solicita-años). Una vez seleccionados los años deseados, al hacer clic en el botón **"Descargar informe"**, se generará automáticamente el informe correspondiente a ese período.
+> Al acceder, se mostrará una página donde se deberá seleccionar un rango de años (ver [Página que solicita años](#p%C3%A1gina-que-solicita-a%C3%B1os). Una vez seleccionados los años deseados, al hacer clic en el botón **"Descargar informe"**, se generará automáticamente el informe correspondiente a ese período.
 
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/descargar_informe.jpg]] | 
@@ -272,22 +273,22 @@ Esta página permite generar un informe a partir de los datos que hayan sido pre
 | **Descargar informe**| 
 
 ### Total number of courses or modules offered (6_2)
-Este informe recoge automáticamente el **número total de asignaturas o cursos ofertados por la Universidad de Burgos (UBU) en un año determinado**, tanto de grados como de másteres oficiales. Los datos se extraen de una base de datos generada previamente a partir de las [guías docentes](####Descargar-datos-nuevos) disponibles en la web oficial de la UBU. **En caso de que falte información** para alguno de los programas, **el sistema  descargará automáticamente las guías necesarias** antes de generar el informe.
+Este informe recoge automáticamente el **número total de asignaturas o cursos ofertados por la Universidad de Burgos (UBU) en un año determinado**, tanto de grados como de másteres oficiales. Los datos se extraen de una base de datos generada previamente a partir de las [guías docentes](#descargar-datos-nuevos) disponibles en la web oficial de la UBU. **En caso de que falte información** para alguno de los programas, **el sistema  descargará automáticamente las guías necesarias** antes de generar el informe.
 
-> _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página donde deberá seleccionar el curso académico del que desea generar el informe y pulsar el botón "**Descargar informe**". En el caso de que no este disponible el año del cuál se desea generar el informe, será necesario descargar los datos previamente; como se indica en el apartado [Descargar datos nuevos](####Descargar-datos-nuevos)._
+> _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página donde deberá seleccionar el curso académico del que desea generar el informe y pulsar el botón "**Descargar informe**". En el caso de que no este disponible el año del cuál se desea generar el informe, será necesario descargar los datos previamente; como se indica en el apartado [Descargar datos nuevos](#descargar-datos-nuevos)._
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_2.jpg]] | 
 |:--:|
 | **Total number of courses or modules offered**| 
 
 ### Ratio of sustainability courses to total courses/subjects (6_3)
-Este informe calcula automáticamente el **ratio de asignaturas sostenibles frente al total de cursos ofertados por la Universidad de Burgos (UBU) en un año determinado**, tanto de grados como de másteres oficiales. Los datos se extraen de una base de datos generada previamente a partir de las [guías docentes](https://github.com/Lorenah2022/GreenMetrics/wiki/Manual-de-usuario/_edit####Descargar-datos-nuevos) disponibles en la web oficial de la UBU.
+Este informe calcula automáticamente el **ratio de asignaturas sostenibles frente al total de cursos ofertados por la Universidad de Burgos (UBU) en un año determinado**, tanto de grados como de másteres oficiales. Los datos se extraen de una base de datos generada previamente a partir de las [guías docentes](#descargar-datos-nuevos) disponibles en la web oficial de la UBU.
 
 El sistema calcula el porcentaje de asignaturas sostenibles en relación con el total de asignaturas ofertadas para los programas de grado y máster, y presenta esta información en un informe detallado. 
 
 **En caso de que falten datos** para alguno de los programas académicos, el sistema **descargará y procesará automáticamente los datos que faltan** antes de continuar con la generación del informe. Todo el proceso está diseñado para ser lo más autónomo posible, facilitando así la actualización anual del informe con un mínimo de intervención manual.
 
-> _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página donde deberá seleccionar el curso académico del que desea generar el informe y pulsar el botón "**Descargar informe**". En el caso de que no este disponible el año del cuál se desea generar el informe, será necesario descargar los datos previamente; como se indica en el apartado [Descargar datos nuevos](####Descargar-datos-nuevos)._
+> _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página donde deberá seleccionar el curso académico del que desea generar el informe y pulsar el botón "**Descargar informe**". En el caso de que no este disponible el año del cuál se desea generar el informe, será necesario descargar los datos previamente; como se indica en el apartado [Descargar datos nuevos](#descargar-datos-nuevos)._
 
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_3.jpg]] | 
@@ -297,7 +298,7 @@ El sistema calcula el porcentaje de asignaturas sostenibles en relación con el 
 ### Total Research Funds Dedicated to Sustainability Research (in US Dollars) (6_4)
 Este informe **calcula automáticamente los fondos destinados a investigación sostenible por la Universidad de Burgos (UBU)**. Los datos necesarios para este cálculo se extraen de un archivo Excel que contiene información sobre las asignaciones económicas para proyectos de investigación. El sistema identifica las partidas correspondientes a proyectos sostenibles y calcula el total de fondos en dólares estadounidenses (US dollars) destinados a dichos proyectos.
 
-> _Para generar este informe, el usuario debe cargar el archivo Excel que contiene la información sobre las asignaciones económicas destinadas a proyectos de investigación. Para ello, debe hacer clic en el botón "Subir su fichero Excel". En la siguiente página, se mostrará el nombre del archivo que se va a cargar, permitiendo al usuario modificarlo en caso de que no haya seleccionado el archivo correcto. Al hacer clic en el botón "Aceptar", el sistema redirigirá al usuario a la página [de configuración de la API](###Datos-de-la-API) para continuar con el proceso._
+> _Para generar este informe, el usuario debe cargar el archivo Excel que contiene la información sobre las asignaciones económicas destinadas a proyectos de investigación. Para ello, debe hacer clic en el botón "Subir su fichero Excel". En la siguiente página, se mostrará el nombre del archivo que se va a cargar, permitiendo al usuario modificarlo en caso de que no haya seleccionado el archivo correcto. Al hacer clic en el botón "Aceptar", el sistema redirigirá al usuario a la página [de configuración de la API](#datos-de-la-api) para continuar con el proceso._
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_4.jpg]] |[[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_4_2.jpg]]|
 |:--:|:--:|
@@ -306,7 +307,7 @@ Este informe **calcula automáticamente los fondos destinados a investigación s
 ### Number of Scholarly Publications on Sustainability (6_7)
 Este informe calcula automáticamente el **número de publicaciones académicas relacionadas con la sostenibilidad realizadas por la Universidad de Burgos (UBU)**. Los datos necesarios para este cálculo se extraen de una consulta automatizada realizada a Google Scholar. 
 
-> _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación de escribir un rango de tres años (como se detalla en el [apartado](###Página-que-solicita-un-rango-de-años)).
+> _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación de escribir un rango de tres años (como se detalla en el [apartado](#p%C3%A1gina-que-solicita-un-rango-de-a%C3%B1os)).
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_7.jpg]] | 
 |:--:|
@@ -315,7 +316,7 @@ Este informe calcula automáticamente el **número de publicaciones académicas 
 ### Number of Events on Environment and Sustainability(6_8)
 Este informe calcula automáticamente el **número de eventos relacionados con la sostenibilidad organizados por la Universidad de Burgos (UBU)**. Los datos necesarios para este cálculo se extraen de documentos de Word (.docx) que contienen información sobre actividades académicas, como conferencias, talleres y entrenamientos prácticos. 
 
-> _Para generar este informe, el usuario debe pulsar el botón "**Descargar informe**".  A continuación de escribir un rango de tres años (como se detalla en el [apartado](###Página-que-solicita-un-rango-de-años)). Al hacer clic en el botón "Descargar informe", el sistema redirigirá al usuario a la página [de configuración de la API](###Datos de la API) para continuar con el proceso._
+> _Para generar este informe, el usuario debe pulsar el botón "**Descargar informe**".  A continuación de escribir un rango de tres años (como se detalla en el [apartado](#p%C3%A1gina-que-solicita-un-rango-de-a%C3%B1os)). Al hacer clic en el botón "Descargar informe", el sistema redirigirá al usuario a la página [de configuración de la API](#datos-de-la-api) para continuar con el proceso._
 
 [[https://github.com/Lorenah2022/GreenMetrics/blob/documentation/images/Castellano/informe_6_8.jpg]] | 
 |:--:|
