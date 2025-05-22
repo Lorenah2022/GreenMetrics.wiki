@@ -5,6 +5,7 @@ GreenMetrics facilitates and streamlines the process of data collection and anal
 
 This manual provides a step-by-step guide to using **GreenMetrics**, from selecting the report to viewing the results. You will find detailed instructions for entering the required parameters, generating reports and exploring the advanced functionalities of the application. 
 
+If you prefer you can watch a videotutorial on the following [link](https://youtu.be/_aeeaMorgvk).
 ## Index:
 
 - [Login](#login)
