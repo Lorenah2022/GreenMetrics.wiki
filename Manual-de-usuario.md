@@ -5,7 +5,9 @@ GreenMetrics facilita y optimiza el proceso de recopilación y análisis de dato
 
 Este manual proporciona una guía paso a paso para utilizar **GreenMetrics**, desde la selección del informe hasta la visualización de los resultados. Encontrarás instrucciones detalladas para ingresar los parámetros necesarios, generar informes y explorar las funcionalidades avanzadas de la aplicación. 
 
-Si lo prefiere puede ver el videotutorial en el siguiente [enlace](https://youtu.be/wxutHaGzC84)
+Si lo prefiere puede ver el videotutorial en el siguiente [enlace.](https://youtu.be/wxutHaGzC84)
+
+Si  prefiere una explicación más extensa, consulte el videotutorial en el siguiente [enlace.](https://youtu.be/cm8XQjadDGE)
 ## Índice:
 - [Login](#login)
 - [Registrarse](#registrarse)
