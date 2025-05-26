@@ -277,7 +277,7 @@ This page allows to generate a report from the data that have been previously do
 
 ### Total number of courses or modules offered (6_2)
 
-This report automatically compiles the **total number of courses or modules offered by the University of Burgos (UBU) in a given year**, both for bachelor's degrees and official master's degrees. The data is extracted from a database previously generated from the [teaching guides](#download-new-data) available on the official website of the UBU. **In case of missing information** for any of the programmes, **the system will automatically download the necessary guides** before generating the report.
+This report automatically compiles the **total number of courses or modules offered by the University of Burgos (UBU) in a given year**, both for bachelor's degrees and official master's degrees. The data is extracted from a database previously generated from the [teaching guides](#download-new-data) available on the official website of the UBU. **In case of missing information** for any of the programmes, **the user should download the necessary guides** before generating the report; following the steps describe in [Download new data](#download-new-data).
 
 > To generate this report, the user must click on the "**Download report**" button. Then, a new page will be displayed where the user must select the academic year for which he/she wants to generate the report and click on the "**Download report**" button. If the year for which you wish to generate the report is not available, you will need to download the data beforehand, as indicated in the section [Download new data](#download-new-data).
 
@@ -291,7 +291,7 @@ This report automatically calculates the **ratio of sustainable courses to total
 
 The system calculates the percentage of sustainable subjects in relation to the total number of subjects offered for the Bachelor's and Master's degree programmes, and presents this information in a detailed report. 
 
-**In case of missing data** for any of the academic programmes, the system will **download and automatically process the corresponding missing data** before continuing with the generation of the report. The whole process is designed to be as autonomous as possible, thus facilitating the annual update of the report with a minimum of manual intervention.
+**In case of missing data** for any of the academic programmes, the user should **download the corresponding missing data** before continuing with the generation of the report, as describe in [Download new data](#download-new-data).
 
 > To generate this report, the user must click on the ‘**Download report**’ button. Then, a new page will be displayed where the user must select the academic year for which he/she wants to generate the report and click on the button ‘**Download report**’. In the event that the year for which the report is to be generated is not available, it will be necessary to download the data previously; as indicated in the section [Download new data](#download-new-data).
 
