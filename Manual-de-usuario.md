@@ -276,7 +276,7 @@ Esta página permite generar un informe a partir de los datos que hayan sido pre
 | **Descargar informe**| 
 
 ### Total number of courses or modules offered (6_2)
-Este informe recoge automáticamente el **número total de asignaturas o cursos ofertados por la Universidad de Burgos (UBU) en un año determinado**, tanto de grados como de másteres oficiales. Los datos se extraen de una base de datos generada previamente a partir de las [guías docentes](#descargar-datos-nuevos) disponibles en la web oficial de la UBU. **En caso de que falte información** para alguno de los programas, **el sistema  descargará automáticamente las guías necesarias** antes de generar el informe.
+Este informe recoge automáticamente el **número total de asignaturas o cursos ofertados por la Universidad de Burgos (UBU) en un año determinado**, tanto de grados como de másteres oficiales. Los datos se extraen de una base de datos generada previamente a partir de las [guías docentes](#descargar-datos-nuevos) disponibles en la web oficial de la UBU. **En caso de que falte información** para alguno de los programas, **el usuario debe descargar los datos faltantes** antes de generar el informe. Para ello debe seguir los pasos que se explican en [Descargar datos nuevos](#descargar-datos-nuevos).
 
 > _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página donde deberá seleccionar el curso académico del que desea generar el informe y pulsar el botón "**Descargar informe**". En el caso de que no este disponible el año del cuál se desea generar el informe, será necesario descargar los datos previamente; como se indica en el apartado [Descargar datos nuevos](#descargar-datos-nuevos)._
 
@@ -289,7 +289,7 @@ Este informe calcula automáticamente el **ratio de asignaturas sostenibles fren
 
 El sistema calcula el porcentaje de asignaturas sostenibles en relación con el total de asignaturas ofertadas para los programas de grado y máster, y presenta esta información en un informe detallado. 
 
-**En caso de que falten datos** para alguno de los programas académicos, el sistema **descargará y procesará automáticamente los datos que faltan** antes de continuar con la generación del informe. Todo el proceso está diseñado para ser lo más autónomo posible, facilitando así la actualización anual del informe con un mínimo de intervención manual.
+**En caso de que falten datos** para alguno de los programas académicos, el usuario **deberá descargar los datos que faltan** antes de continuar con la generación del informe;  como se indica en el apartado [Descargar datos nuevos](#descargar-datos-nuevos).
 
 > _Para generar este informe,  el usuario debe pulsar el botón "**Descargar informe**". A continuación,  se mostrará una nueva página donde deberá seleccionar el curso académico del que desea generar el informe y pulsar el botón "**Descargar informe**". En el caso de que no este disponible el año del cuál se desea generar el informe, será necesario descargar los datos previamente; como se indica en el apartado [Descargar datos nuevos](#descargar-datos-nuevos)._
 
